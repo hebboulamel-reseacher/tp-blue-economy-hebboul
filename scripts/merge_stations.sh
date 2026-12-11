@@ -1,4 +1,3 @@
-%%writefile scripts/merge_stations.sh
 #!/bin/bash
 # Count and merge the SST station files (TP1)
 set -e
